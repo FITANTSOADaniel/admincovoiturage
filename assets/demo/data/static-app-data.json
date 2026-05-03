@@ -1,0 +1,98 @@
+{
+  "trajets": [
+    {
+      "id": 1,
+      "departure": "Paris",
+      "destination": "Lyon",
+      "date": "2024-02-15T08:00:00Z",
+      "price": 45.50,
+      "seats": 4,
+      "availableSeats": 2,
+      "status": "ACTIVE",
+      "driverId": 1,
+      "createdAt": "2024-02-10T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "departure": "Lyon",
+      "destination": "Marseille",
+      "date": "2024-02-16T14:30:00Z",
+      "price": 35.00,
+      "seats": 3,
+      "availableSeats": 3,
+      "status": "ACTIVE",
+      "driverId": 3,
+      "createdAt": "2024-02-11T15:20:00Z"
+    },
+    {
+      "id": 3,
+      "departure": "Paris",
+      "destination": "Strasbourg",
+      "date": "2024-02-20T09:15:00Z",
+      "price": 65.00,
+      "seats": 4,
+      "availableSeats": 0,
+      "status": "COMPLETED",
+      "driverId": 5,
+      "createdAt": "2024-02-05T12:00:00Z"
+    }
+  ],
+  "contrats": [
+    {
+      "id": 1,
+      "userId": 1,
+      "type": "Transport individuel",
+      "startDate": "2024-01-01T00:00:00Z",
+      "endDate": "2024-12-31T23:59:59Z",
+      "status": "ACTIVE",
+      "createdAt": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "type": "Transport collectif",
+      "startDate": "2024-02-01T00:00:00Z",
+      "endDate": "2024-07-31T23:59:59Z",
+      "status": "ACTIVE",
+      "createdAt": "2024-01-20T14:30:00Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "title": "Nouveau trajet disponible",
+      "message": "Un nouveau trajet Paris-Lyon est disponible",
+      "type": "TRIP",
+      "isRead": false,
+      "createdAt": "2024-02-10T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Contrat renouvelé",
+      "message": "Votre contrat a été renouvelé avec succès",
+      "type": "CONTRACT",
+      "isRead": true,
+      "createdAt": "2024-01-20T14:30:00Z"
+    }
+  ],
+  "publicities": [
+    {
+      "id": 1,
+      "title": "Promotion spéciale",
+      "description": "Réduction de 20% sur tous les trajets",
+      "image": "promo.jpg",
+      "isActive": true,
+      "createdAt": "2024-02-01T00:00:00Z"
+    }
+  ],
+  "cards": [
+    {
+      "id": 1,
+      "userId": 1,
+      "cardNumber": "**** **** **** 1234",
+      "expiryDate": "12/26",
+      "isDefault": true,
+      "createdAt": "2024-01-15T10:00:00Z"
+    }
+  ]
+}

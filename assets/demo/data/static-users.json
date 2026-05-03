@@ -1,0 +1,100 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Dupont",
+      "firstName": "Jean",
+      "email": "jean.dupont@example.com",
+      "phone": "+33123456789",
+      "isAdmin": false,
+      "isDriver": true,
+      "isDeleted": false,
+      "status": "ACCEPTED",
+      "createdAt": "2024-01-15T10:00:00Z",
+      "association_id": 1
+    },
+    {
+      "id": 2,
+      "name": "Martin",
+      "firstName": "Marie",
+      "email": "marie.martin@example.com",
+      "phone": "+33123456790",
+      "isAdmin": false,
+      "isDriver": false,
+      "isDeleted": false,
+      "status": "ACCEPTED",
+      "createdAt": "2024-01-20T14:30:00Z",
+      "association_id": 1
+    },
+    {
+      "id": 3,
+      "name": "Dubois",
+      "firstName": "Pierre",
+      "email": "pierre.dubois@example.com",
+      "phone": "+33123456791",
+      "isAdmin": false,
+      "isDriver": true,
+      "isDeleted": false,
+      "status": "NEW",
+      "createdAt": "2024-02-01T09:15:00Z",
+      "association_id": 2
+    },
+    {
+      "id": 4,
+      "name": "Garcia",
+      "firstName": "Sophie",
+      "email": "sophie.garcia@example.com",
+      "phone": "+33123456792",
+      "isAdmin": true,
+      "isDriver": false,
+      "isDeleted": false,
+      "status": "ACCEPTED",
+      "createdAt": "2024-01-10T16:45:00Z",
+      "association_id": 1
+    },
+    {
+      "id": 5,
+      "name": "Lefebvre",
+      "firstName": "Michel",
+      "email": "michel.lefebvre@example.com",
+      "phone": "+33123456793",
+      "isAdmin": false,
+      "isDriver": true,
+      "isDeleted": false,
+      "status": "NEW",
+      "createdAt": "2024-02-05T11:20:00Z",
+      "association_id": 2
+    }
+  ],
+  "associations": [
+    {
+      "id": 1,
+      "name": "Association Parisienne",
+      "description": "Association de transport parisienne",
+      "createdAt": "2023-12-01T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Transport Lyon",
+      "description": "Service de transport lyonnais",
+      "createdAt": "2023-11-15T00:00:00Z"
+    }
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "name": "Bronze",
+      "description": "Niveau débutant"
+    },
+    {
+      "id": 2,
+      "name": "Argent",
+      "description": "Niveau intermédiaire"
+    },
+    {
+      "id": 3,
+      "name": "Or",
+      "description": "Niveau expert"
+    }
+  ]
+}
